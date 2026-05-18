@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/EngineApi/app" isTestSource="false" packagePrefix="App\" />
+      <sourceFolder url="file://$MODULE_DIR$/EngineApi/database/factories" isTestSource="false" packagePrefix="Database\Factories\" />
+      <sourceFolder url="file://$MODULE_DIR$/EngineApi/database/seeders" isTestSource="false" packagePrefix="Database\Seeders\" />
+      <sourceFolder url="file://$MODULE_DIR$/EngineApi/tests" isTestSource="true" packagePrefix="Tests\" />
+      <sourceFolder url="file://$MODULE_DIR$/EngineApi/tests/Feature" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/EngineApi/tests/Unit" isTestSource="true" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/brick/math" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/carbonphp/carbon-doctrine-types" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/dflydev/dot-access-data" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/doctrine/inflector" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/doctrine/lexer" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/dragonmantank/cron-expression" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/egulias/email-validator" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/fakerphp/faker" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/filp/whoops" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/fruitcake/php-cors" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/graham-campbell/result-type" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/guzzlehttp/guzzle" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/guzzlehttp/promises" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/guzzlehttp/psr7" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/guzzlehttp/uri-template" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/hamcrest/hamcrest-php" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/laravel/framework" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/laravel/pail" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/laravel/pint" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/laravel/prompts" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/laravel/sail" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/laravel/serializable-closure" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/laravel/tinker" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/lcobucci/clock" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/lcobucci/jwt" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/league/commonmark" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/league/config" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/league/flysystem" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/league/flysystem-local" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/league/mime-type-detection" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/league/uri" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/league/uri-interfaces" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/mockery/mockery" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/monolog/monolog" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/myclabs/deep-copy" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/nesbot/carbon" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/nette/schema" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/nette/utils" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/nikic/php-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/nunomaduro/collision" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/nunomaduro/termwind" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phar-io/manifest" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phar-io/version" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phpoption/phpoption" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phpunit/php-code-coverage" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phpunit/php-file-iterator" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phpunit/php-invoker" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phpunit/php-text-template" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phpunit/php-timer" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/phpunit/phpunit" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/clock" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/container" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/event-dispatcher" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/http-client" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/http-factory" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/http-message" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/log" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psr/simple-cache" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/psy/psysh" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/ralouphie/getallheaders" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/ramsey/collection" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/ramsey/uuid" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/cli-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/code-unit" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/code-unit-reverse-lookup" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/comparator" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/complexity" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/diff" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/environment" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/exporter" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/global-state" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/lines-of-code" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/object-enumerator" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/object-reflector" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/recursion-context" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/type" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/sebastian/version" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/staabm/side-effects-detector" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/stella-maris/clock" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/clock" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/console" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/css-selector" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/deprecation-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/error-handler" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/event-dispatcher" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/event-dispatcher-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/finder" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/http-foundation" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/http-kernel" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/mailer" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/mime" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-ctype" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-intl-grapheme" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-intl-idn" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-intl-normalizer" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-mbstring" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-php80" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-php83" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-php84" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-php85" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/polyfill-uuid" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/process" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/routing" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/service-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/string" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/translation" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/translation-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/uid" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/var-dumper" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/symfony/yaml" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/theseer/tokenizer" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/tijsverkoyen/css-to-inline-styles" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/tymon/jwt-auth" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/vlucas/phpdotenv" />
+      <excludeFolder url="file://$MODULE_DIR$/EngineApi/vendor/voku/portable-ascii" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

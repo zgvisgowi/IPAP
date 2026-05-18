@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MediCore Dashboard</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600&display=swap');
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html,body{
+  width:100%;
+  overflow-x:hidden;
+}
+
+.root{
+  font-family:'DM Sans',sans-serif;
+  background:#f0f4f8;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+.header{
+  background:#0f3460;
+  height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 1.2rem;
+  flex-shrink:0;
+}
+
+.header-left{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+  color:white;
+}
+
+.hamburger{
+  display:none;
+  flex-direction:column;
+  gap:4px;
+  cursor:pointer;
+  padding:4px;
+}
+
+.hamburger span{
+  width:19px;
+  height:2px;
+  background:white;
+  border-radius:2px;
+}
+
+.header-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.role-switcher{
+  display:flex;
+  background:rgba(255,255,255,0.1);
+  border-radius:8px;
+  padding:3px;
+  gap:2px;
+}
+
+.rs-btn{
+  padding:5px 11px;
+  border-radius:6px;
+  font-size:12px;
+  font-weight:500;
+  color:rgba(255,255,255,0.6);
+  cursor:pointer;
+  border:none;
+  background:transparent;
+}
+
+.rs-btn.active{
+  background:white;
+  color:#0f3460;
+}
+
+.avatar{
+  width:33px;
+  height:33px;
+  background:#1a7fbf;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:12px;
+  font-weight:600;
+  color:white;
+}
+
+/* ================= BODY ================= */
+
+.body{
+  display:flex;
+  flex:1;
+  min-height:0;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+  width:195px;
+  background:white;
+  border-right:1px solid #e2e8f0;
+  display:flex;
+  flex-direction:column;
+  padding:1rem 0;
+  transition:transform .25s;
+}
+
+.sidebar-overlay{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.35);
+  z-index:10;
+}
+
+.nav-item{
+  padding:8px 10px;
+  margin:2px 10px;
+  border-radius:8px;
+  font-size:13px;
+  color:#64748b;
+  cursor:pointer;
+}
+
+.nav-item:hover,
+.nav-item.active{
+  background:#eff8ff;
+  color:#1a7fbf;
+}
+
+/* ================= MAIN ================= */
+
+.main{
+  flex:1;
+  padding:1.4rem;
+  overflow:auto;
+}
+
+.page-title{
+  font-family:'Playfair Display',serif;
+  font-size:20px;
+  color:#0f3460;
+}
+
+.page-sub{
+  font-size:13px;
+  color:#94a3b8;
+  margin-bottom:1rem;
+}
+
+/* STATS */
+
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  margin-bottom:1rem;
+}
+
+.sc{
+  background:white;
+  border-radius:12px;
+  padding:1rem;
+  border:1px solid #e2e8f0;
+}
+
+.sc-val{
+  font-size:21px;
+  font-weight:600;
+  color:#0f3460;
+}
+
+/* CARDS */
+
+.grid2,.grid3{
+  display:grid;
+  gap:10px;
+}
+
+.grid2{
+  grid-template-columns:1fr 1fr;
+}
+
+.grid3{
+  grid-template-columns:1.4fr 1fr;
+}
+
+.card{
+  background:white;
+  border-radius:12px;
+  border:1px solid #e2e8f0;
+  padding:1rem;
+}
+
+/* APPOINTMENTS */
+
+.appt{
+  display:flex;
+  justify-content:space-between;
+  padding:8px 0;
+  border-bottom:1px solid #f1f5f9;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:900px){
+  .stats-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .grid2,.grid3{
+    grid-template-columns:1fr;
+  }
+}
+
+/* MOBILE MAIN FIX */
+
+@media (max-width:600px){
+
+  .hamburger{
+    display:flex;
+  }
+
+  .role-switcher{
+    display:none;
+  }
+
+  .sidebar{
+    position:fixed;
+    top:56px;
+    left:0;
+    bottom:0;
+    width:220px;
+    transform:translateX(-100%);
+    z-index:20;
+    background:white;
+  }
+
+  .sidebar.open{
+    transform:translateX(0);
+  }
+
+  .sidebar-overlay.open{
+    display:block;
+  }
+
+  .main{
+    padding:1rem;
+  }
+
+  .stats-grid{
+    grid-template-columns:1fr;
+  }
+
+  .page-title{
+    font-size:18px;
+  }
+
+  .page-sub{
+    font-size:12px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width:380px){
+  .page-title{
+    font-size:16px;
+  }
+
+  .sc-val{
+    font-size:18px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="root">
+
+  <div class="header">
+
+    <div class="header-left">
+      <div class="hamburger" onclick="toggleSidebar()">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="logo">MediCore</div>
+    </div>
+
+    <div class="header-right">
+      <div class="role-switcher">
+        <button class="rs-btn active">ადმინი</button>
+        <button class="rs-btn">ექიმი</button>
+        <button class="rs-btn">პაციენტი</button>
+      </div>
+      <div class="avatar">გმ</div>
+    </div>
+
+  </div>
+
+  <div class="sidebar-overlay" id="overlay" onclick="closeSidebar()"></div>
+
+  <div class="body">
+
+    <div class="sidebar" id="sidebar">
+
+      <div class="nav-item active">Dashboard</div>
+      <div class="nav-item">პაციენტები</div>
+      <div class="nav-item">ექიმები</div>
+      <div class="nav-item">ვიზიტები</div>
+
+    </div>
+
+    <div class="main">
+
+      <div class="page-title">Dashboard</div>
+      <div class="page-sub">ადმინისტრატორი</div>
+
+      <div class="stats-grid">
+
+        <div class="sc"><div class="sc-val">1248</div></div>
+        <div class="sc"><div class="sc-val">34</div></div>
+        <div class="sc"><div class="sc-val">48</div></div>
+        <div class="sc"><div class="sc-val">₾84k</div></div>
+
+      </div>
+
+      <div class="grid3">
+
+        <div class="card">
+          <div>დღის ვიზიტები</div>
+          <div class="appt"><div>ნინო</div><div>10:00</div></div>
+          <div class="appt"><div>გიორგი</div><div>11:30</div></div>
+        </div>
+
+        <div class="card">
+          <div>სწრაფი მოქმედება</div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function toggleSidebar(){
+  document.getElementById('sidebar').classList.toggle('open');
+  document.getElementById('overlay').classList.toggle('open');
+}
+
+function closeSidebar(){
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('overlay').classList.remove('open');
+}
+</script>
+
+</body>
+</html>

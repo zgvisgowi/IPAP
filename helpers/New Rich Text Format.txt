@@ -1,0 +1,113 @@
+
+Table users {
+  id integer [primary key]
+  name varchar
+  surname varchar
+  contactNumber varchar
+  email varchar [unique]
+  created_at timestamp
+  updated_at timestamp
+  deleted_at timestamp
+  password varchar //hashed
+}
+Table Roles{
+  id integer [primary key]
+  name varchar
+}
+Table User_role_access {
+  User_id integer
+  role_id integer
+  indexes {
+    (User_id,role_id) [pk]
+  }
+
+}
+Table Doctors {
+  id integer [primary key]
+  user_id integer
+  speciality varchar 
+  department_id integer
+  license_number varchar
+}
+Table Patients{
+  id integer [primary key]
+  user_id integer
+  gender varchar 
+  address varchar 
+  DateofBirth date
+}
+
+Table Appointments{
+  id integer [primary key]
+  AppointmentDateTime datetime
+  patient_id integer
+  doctor_id integer
+  status varchar
+}
+
+
+/*
+patient_id → ON DELETE RESTRICT
+doctor_id → ON DELETE RESTRICT
+*/
+
+
+Table Treatments{
+  id integer [primary key]
+  treatments_date date 
+  TreatmentDescription varchar 
+  TreatmentCost decimal(10,2)
+  Appointment_id integer
+}
+Table MedicalRecords{
+  id integer [primary key]
+  RecordDate date
+  RecordDetails text
+  patient_id integer
+  doctor_id integer
+}
+
+/*
+patient_id → ON DELETE RESTRICT
+doctor_id → ON DELETE RESTRICT
+*/
+
+
+Table Departments{
+  id integer [primary key]
+  name varchar
+}
+Table Medical_Reports{
+  id integer [primary key]
+  patient_id integer
+  fileLocation varchar //storage
+  created_at timestamp
+  file_type varchar
+}
+
+//მომხმარებლის შექმნის შემდეგ ეს მოგვცემს შესაძლებლობას
+//მრავალპროფილური აქაუნთები ქონდეს მომხმარებელს 
+// ერთიდაიგივე ადამიანი შეძლება იყოს პაციენტიც და ექიმიც
+// უფრო ორგანიზებული რომ იყოს
+// ჯერ გაიწერება როლი 
+// და როლიდან გამომდინარე შეიქმნება ინტერფეისი 
+
+Ref:  Doctors.user_id > users.id
+Ref:  Patients.user_id > users.id 
+//დეპარტამენტები 
+Ref: Doctors.department_id> Departments.id
+// ვიზიტების რელაციები 
+Ref: Patients.id > Appointments.patient_id
+Ref: Doctors.id > Appointments.doctor_id
+
+Ref: Patients.id > MedicalRecords.patient_id
+Ref: Doctors.id > MedicalRecords.doctor_id
+
+Ref:Medical_Reports.patient_id > Patients.id 
+
+Ref: Treatments.Appointment_id> Appointments.id
+//Ref: User_role_acsees.role_id > Doctors.id
+Ref: User_role_access.role_id > Roles.id 
+Ref: User_role_access.User_id > users.id 
+
+ 
