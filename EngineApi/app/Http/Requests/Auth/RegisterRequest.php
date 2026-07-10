@@ -49,6 +49,7 @@ class RegisterRequest extends FormRequest
             'password.confirmed' => 'პაროლები არ ემთხვევა.',
             'role.in' => 'როლი უნდა იყოს: doctor, patient ან admin.',
             'license_number.unique' => 'ეს სალიცენზიო ნომერი უკვე რეგისტრირებულია.',
+            'personal_id'=>'nullable|string|max:20|unique:users,personal_id',
         ];
     }
 }

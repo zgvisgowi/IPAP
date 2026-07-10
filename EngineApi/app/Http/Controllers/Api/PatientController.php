@@ -16,7 +16,7 @@ class PatientController extends Controller
     {
         $user=$request->user();
 
-        if ( !$user->isAdmin() && !$user->isDoctor()){
+        if ( !$user?->isAdmin() && !$user->isDoctor()){
             return $this->forbidden();
         }
         $patients=Patient::with('user')
@@ -26,6 +26,7 @@ class PatientController extends Controller
                     $u->where('name','like',"%{$request->search}%"))
                         ->orWhere('surname','like',"%{$request->search}%")
                         ->orWhere('email','like',"%{$request->search}%")
+                        ->orWhere('personal_id','like',"%{$request->search}%")
             )
             ->get();
         return $this->success($patients);

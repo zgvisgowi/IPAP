@@ -16,7 +16,7 @@ class AppointmentController extends Controller
 
     public function doctorAppointments(Request $request):JsonResponse
     {
-        $doctor = $request->user()->doctor;
+        $doctor = $request->user()?->doctor;
 
         if (!$doctor) {
             return $this->forbidden('მხოლოდ ექიმებისთვის');

@@ -49,7 +49,8 @@ class DoctorController extends Controller
 
     public function appointments(Request $request,int $id):JsonResponse
     {
-        $doctor=Doctor::findOrFile($id);
+        $doctor=Doctor::findOrFail($id);
+
         $user=$request->user();
         if(! $user->isAdmin() && $user->doctor?->id !==$id){
             return $this->forbidden();

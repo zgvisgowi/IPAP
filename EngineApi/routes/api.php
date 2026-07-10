@@ -7,6 +7,12 @@ use App\Http\Controllers\Api\DoctorController;
 use App\Http\Controllers\Api\PatientController;
 use App\Http\Controllers\Api\AppointmentController;
 use App\Http\Controllers\Api\TreatmentController;
+use App\Http\Controllers\Api\MedicalRecordController;
+use App\Http\Controllers\Api\MedicalReportController;
+
+
+
+
 
 Route::prefix('v1')->group(function () {
 
@@ -54,4 +60,19 @@ Route::prefix('v1')->group(function () {
     Route::post('treatments',[TreatmentController::class,'store'])->middleware('role:doctor,admin');
     Route::put('treatments/{id}',[TreatmentController::class,'update'])->middleware('role:doctor,admin');
     Route::delete('treatments/{id}',[TreatmentController::class,'destroy'])->middleware('role:admin');
+
+
+    Route::get('medical-records',[MedicalRecordController::class,'index']);
+    Route::post('medical-records',[MedicalRecordController::class,'store'])->middleware('role:doctor');
+    Route::get('medical-records/{id}',[MedicalRecordController::class,'show']);
+    Route::put('medical-records/{id}',[MedicalRecordController::class,'update'])->middleware('role:doctor,admin');
+    Route::delete('medical-records/{id}',[MedicalRecordController::class,'destroy'])->middleware('role:admin');
+
+    // ── Medical Reports ───────────────────────────────
+Route::get('medical-reports',               [MedicalReportController::class, 'index']);
+Route::post('medical-reports',              [MedicalReportController::class, 'store'])->middleware('role:doctor,admin');
+Route::get('medical-reports/{id}',          [MedicalReportController::class, 'show']);
+Route::get('medical-reports/{id}/download', [MedicalReportController::class, 'download']);
+Route::delete('medical-reports/{id}',       [MedicalReportController::class, 'destroy'])->middleware('role:admin');
+
 });

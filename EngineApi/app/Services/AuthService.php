@@ -19,6 +19,7 @@ class AuthService
             'surname' => $data['surname'],
             'email' => $data['email'],
             'contact_number' => $data['contact_number'] ?? null,
+            'personal_id'=>$data['personal_id'] ?? null,
             'password' => Hash::make($data['password']),
         ]);
         $role = Role::where('name', $data['role'])->firstOrFail();
